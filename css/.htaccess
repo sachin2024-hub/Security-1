@@ -1,0 +1,9 @@
+<FilesMatch "\.css$">
+    Require all denied
+    <RequireAny>
+        Require expr %{HTTP_REFERER} =~ m#^http://localhost/IT107#
+    </RequireAny>
+</FilesMatch>
+ErrorDocument 403 http://localhost/IT107%20semi_final_part1/html/404.html  
+
+
